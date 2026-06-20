@@ -38,6 +38,20 @@ drivetrain, and relay-fire scheme. They differ in mass, footprint and cradle.
 | **B — Carbine** | 1× full-size M4 / AR15 | 780 mm | 80 mm + counterweight | direct drive | 1 | Balanced general purpose; best range |
 | **C — Sentry** | 2× M4 / AR15 (original concept) | 780 mm | 190 mm dual | geared-down / counterweighted | 2 | Max volume of fire; fixed emplacement |
 
+### Where to buy the guns (all electric / AEG)
+
+- **A — Scout (compact SMG):**
+  - Elite Force / Umarex H&K MP5K AEG — [Evike](https://www.evike.com/products/16203/) · [Amazon](https://www.amazon.com/Heckler-Koch-Airsoft-Rifle-2275055/dp/B0831V1HDC)
+  - ASG CZ Scorpion EVO 3 A1 AEG — [Evike](https://www.evike.com/products/48451/) · [Airsoft Station](https://airsoftstation.com/asg-cz-scorpion-evo-3-a1-carbine-aeg-airsoft-rifle/) · [Amazon](https://www.amazon.com/ASG-Scorpion-Evo-Airsoft-Gun/dp/B00MBR9JZ2)
+- **B — Carbine (single M4 / AR15):**
+  - SOFT AIR USA Colt M4A1 CQBR AEG — [Amazon](https://www.amazon.com/Soft-CQBR-RIS-Automatic-Electric-Airsoft/dp/B01LX6OTUB)
+  - More M4 options — [Evike M4 carbine category](https://www.evike.com/shop/21/672/1110/1111)
+- **C — Sentry (2× M4 / AR15):** buy two of the Carbine rifle above, or the original
+  build's Jing Gong M4 RIS — [Amazon](https://www.amazon.com/Jing-Gong-RIS-System-Airsoft/dp/B000YKK7TU)
+
+> Batteries/chargers are usually sold separately. Confirm the gun is a true AEG
+> (electric) — the relay-fire wiring depends on it. Check local age/retail laws.
+
 ### BOM delta vs. the root README
 - **A — Scout:** no extra parts; shorter GT2 belt is fine. Smallest base plate.
 - **B — Carbine:** add a rear counterweight (~150–250 g) on the cradle to
